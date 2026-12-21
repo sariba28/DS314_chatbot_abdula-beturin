@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>AccessAble Admin</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<main class="login">
+  <form method="post" class="form">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <a class="logo" href="/">AccessAble</a>
+    <h1>Report review</h1>
+    <p>Administrator sign-in</p>
+    {% with messages = get_flashed_messages() %}{% for m in messages %}<p class="error" role="alert">{{ m }}</p>{% endfor %}{% endwith %}
+    {% if disabled %}<p class="notice">Administrator login is disabled because the <code>ADMIN_PASSWORD</code> environment variable is not set. Set it and restart the server.</p>{% endif %}
+    <label>Password<input type="password" name="password" required autocomplete="current-password"{% if disabled %} disabled{% endif %}></label>
+    <button class="btn"{% if disabled %} disabled{% endif %}>Sign in</button>
+    <a href="/">Back to homepage</a>
+  </form>
+</main>
+</body>
+</html>

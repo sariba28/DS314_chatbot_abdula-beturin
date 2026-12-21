@@ -1,0 +1,226 @@
+{
+  "_meta": {
+    "description": "AccessAble knowledge base. 'real-paraphrased' entries are our own plain-language summaries of the 2024 Revised Implementing Rules and Regulations (IRR) of Batas Pambansa Blg. 344 as published by the National Council on Disability Affairs (NCDA). 'synthetic' entries were written by the project team as practical guidance and are NOT official standards.",
+    "primary_source": "https://ncda.gov.ph/revised-2024-rules-and-regulations-implementing-batas-pambansa-344/",
+    "retrieved": "2026-12-19",
+    "note": "Values are in millimetres unless stated. Always confirm against the official IRR and the local building official."
+  },
+  "chunks": [
+    {
+      "id": "ramp-standard",
+      "title": "Accessible ramps: width and gradient",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, A.1 Accessible Ramps (NCDA)",
+      "keywords": "ramp slope gradient incline steep steepness width rise length landing wheelchair step-free",
+      "text": "A ramp is needed wherever there is a change in level, unless a dropped sidewalk, curb ramp, elevator or other mechanical device serves it. An accessible ramp needs a minimum clear width of 1,200 mm and a gradient not steeper than 1:20 (5%). Steeper gradients may be allowed in special cases depending on the length to be covered. The IRR table lists two rows: at 1:20 a landing is needed at 15 m intervals; at 1:15 the maximum length is 10.50 m, the maximum rise is 700 mm, and the landing interval is 10 m."
+    },
+    {
+      "id": "ramp-features",
+      "title": "Ramp features: landings, handrails, edges",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, A.1 Accessible Ramps (NCDA)",
+      "keywords": "wheelchair ramp landing handrail edge curb tactile warning railing vehicle level area",
+      "text": "Ramps need a level area of at least 1,800 mm at the top and bottom, and intermediate landings of at least 1,800 mm when a ramp is longer than 10.50 m. Handrails go on both sides at 700 mm and 900 mm above the ramp surface and are required where the change in grade is higher than 170 mm; each handrail extends 300 mm horizontally at both ends. A raised edge of at least 100 mm is needed on both sides. Tactile warning strips (600 mm deep, starting 300 mm from the head and foot) are required. A ramp with a rise over 200 mm that leads down toward vehicle traffic needs a railing across its lower end, at least 1,800 mm from the foot."
+    },
+    {
+      "id": "ramp-old-figures",
+      "title": "Outdated ramp and door figures (1:12, 6 m, 800 mm)",
+      "type": "real-paraphrased",
+      "source": "Comparison by the AccessAble team: 2024 Revised IRR (NCDA) versus earlier IRR figures quoted in Senate Resolution and news reports",
+      "keywords": "1:12 old outdated older previous 6 meters 800 mm conflicting different figures version",
+      "text": "Many older websites, school notes and news reports still quote the earlier BP 344 figures: a ramp gradient of 1:12, a ramp length of 6 m before a landing, and a door clear width of 800 mm. The 2024 revised IRR published by NCDA uses a 1:20 gradient as the ramp standard (with the 1:15 row described in the ramp table) and sets the minimum door clear width at 900 mm. If a number from another source differs, check which version it follows and confirm with the local building official."
+    },
+    {
+      "id": "curb-ramps",
+      "title": "Curb ramps and dropped sidewalks",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, B.1-B.2 (NCDA)",
+      "keywords": "curb ramp dropped sidewalk crossing gutter cross gradient sidewalk",
+      "text": "Dropped sidewalks go at pedestrian crossings and at the ends of walkways on private streets or access roads, and at crossings their width matches the crossing. They slope toward the road with a maximum cross gradient of 1:100 (1%) so water does not collect, and the height difference between the level area and the road or gutter must not exceed 19 mm. Curb ramps are only allowed where they do not narrow the walkway or the 1,500 x 1,500 mm turning area, and only on sidewalks wider than 3,300 mm with a 150 mm curb; otherwise dropped sidewalks are used. A curb ramp gradient must not be steeper than 1:15."
+    },
+    {
+      "id": "walkways",
+      "title": "Sidewalks, walkways and pathways",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, B.3 Pathways, Sidewalks and Walkways (NCDA)",
+      "keywords": "sidewalk walkway pathway path width gradient grating headroom bollard obstruction street furniture surface",
+      "text": "Walkways should be as level as possible and slip-resistant when wet or dry. Where possible the gradient is not steeper than 1:20 (5%) with a cross gradient of at most 1:100 (1%). Minimum width is 1,500 mm, or 1,800 mm where two wheelchairs need to pass. Headroom must be at least 2,200 mm. Passing or turning spaces of at least 1,800 mm are needed at most 12,000 mm apart. Surface breaks or edges above 6 mm are not allowed, grating openings may be at most 13 mm, and at least 900 mm of clear passage must be kept around columns, poles or bollards."
+    },
+    {
+      "id": "entrances",
+      "title": "Accessible entrances",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, C.1 Accessible Entrances (NCDA)",
+      "keywords": "wheelchair entrance entry main public step-free access vestibule glass lobby weather protection arrival",
+      "text": "All public entrances must be accessible, not just a side or service entrance. Entrances must be reachable from arrival and departure points to the interior lobby without longer detours for persons with disabilities. If an entrance is not level with the site, an accessible ramp or wheelchair lift is needed. An entrance with a vestibule needs a level area of at least 1,800 x 1,800 mm. Frameless glass doors and panels need contrasting horizontal or graphic markings between 800 mm and 1,500 mm above the floor, and entrances should have full weather protection."
+    },
+    {
+      "id": "doors",
+      "title": "Doors and doorways",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, C.2-C.4 Doors, Thresholds, Switches (NCDA)",
+      "keywords": "wheelchair door doorway width clear opening threshold handle hardware automatic swing sliding level space switch",
+      "text": "Doors need a minimum clear width of 900 mm, measured from the face of the door opened to 90 degrees to the door jamb; double-leaf doors need 1,800 mm. A clear level space of 1,800 x 1,800 mm is needed before and beyond a door. Interior door closers should not need more than 2.0 kg of opening force. Handles, pulls and lever locksets sit at 900 mm and must not need wrist twisting or tight grasping. Thresholds are at most 12 mm high and beveled if higher than 6 mm. Swing-out doors are used for toilets, closets and storage rooms. Automatic doors are preferred where practical, with push-button controls between 900 and 1,200 mm high."
+    },
+    {
+      "id": "corridors",
+      "title": "Corridors and turning space",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, C.5 Corridors (NCDA)",
+      "keywords": "wheelchair corridor hallway turn turnabout dead end width wheelchair passing",
+      "text": "Corridors need a minimum clear width of 1,500 mm so a wheelchair user and a person without a disability can pass each other. Turnabout spaces of at least 1,800 x 1,800 mm must be provided at most 12,000 mm apart, and at or within 3,500 mm of every dead-end corridor. Corridors stay level with a slip-resistant surface."
+    },
+    {
+      "id": "toilets",
+      "title": "Accessible toilets and restrooms",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, C.6 Toilets and Baths (NCDA)",
+      "keywords": "wheelchair toilet restroom washroom bathroom comfort room grab bars cubicle stall lavatory sink flush door call button",
+      "text": "An accessible toilet cubicle needs a minimum area of 1,800 x 1,800 mm, a fixed L-type grab bar on the side wall and a flip-up grab bar on the other side (both about 300 mm above the seat), a toilet seat height of 450 mm, a lever-type flush, and a bidet or flexible spray hose. Faucets and flushes must work without fine finger manipulation. The door opens outward, has a horizontal pull bar at 900 mm, and can be opened from the outside in an emergency. An emergency call button sits 400 to 600 mm above the floor. Each floor needs at least one accessible female and one accessible male cubicle for every 20 or fewer gendered cubicles, and a multi-user toilet room needs a separate accessible stand-alone toilet."
+    },
+    {
+      "id": "parking",
+      "title": "Accessible parking",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, A.6 Parking (NCDA)",
+      "keywords": "parking slot space car vehicle pwd placard sign nearest entrance",
+      "text": "An accessible parking slot is at least 4,000 mm wide and 5,000 mm long, with a walkway of at least 1,200 mm clear width between the front ends of parked cars. It must be level and firm, never on a ramped or sloping area, and located nearest to the accessible entrance. A lot with 1 to 25 slots needs 1 accessible slot, 26 to 50 needs 2, 51 to 75 needs 3, and 76 to 100 needs 4. Each slot has a pole-mounted sign (600 x 600 mm, at least 2,200 mm above the floor) and a pavement symbol. The person with a disability must be on board the vehicle, and a placard with the control number and PWD ID is hung on the rear-view mirror."
+    },
+    {
+      "id": "elevators",
+      "title": "Elevators and lifts",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, C.8-C.9 Elevators, Platform Lifts (NCDA)",
+      "keywords": "elevator lift braille buttons car floor indicator voice emergency platform lift stair lift multi-storey",
+      "text": "Buildings for public use need an elevator or another means such as a ramp or platform lift to move between storeys. Accessible elevators should be no more than 30 m from the entrance. The car is at least 1,400 mm deep and 1,200 mm wide with a clear door opening of at least 900 mm, handrails at 900 mm on both sides and the rear, and an operating panel at 900 mm. Control buttons have Braille and tactile marks and are at least 20 mm in diameter; floor indicators in Braille are on the door jambs at 1,200 mm. Voice announcements, audio-visual emergency indicators and a two-way emergency communication system are required. Where an elevator is impractical, a platform lift (900 mm door, 1,000 to 1,200 mm wide by 1,400 mm deep) is recommended."
+    },
+    {
+      "id": "signage-tactile",
+      "title": "Signage, symbols and tactile paths",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, A.7 Signage and Wayfinding (NCDA)",
+      "keywords": "sign signage symbol braille tactile blocks contrast wayfinding raised letters tapping rail protruding",
+      "text": "The International Symbol of Access is a white wheelchair figure facing right on a UN-blue square. Signs use graphics, text and Braille, are mounted no higher than 1,500 mm to the center of the sign, and need at least 30% luminance contrast; accessible-toilet door signs are 200 x 200 mm. Tactile floor blocks (300 x 300 mm) guide people with visual disabilities: warning blocks 600 mm deep are set back 300 mm before hazards such as stairs and ramps. Objects on walls should not protrude more than 100 mm into walkways below 2,000 mm height, and a tapping rail at 400 to 580 mm is used where headroom is 2,000 mm or less."
+    },
+    {
+      "id": "visual-disability",
+      "title": "Support for people with visual disabilities",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A (A.7, A.11, B.3, C.8, C.12) (NCDA)",
+      "keywords": "blind low vision visual impairment braille tactile contrast voice audible guide dog service animal atm kiosk",
+      "text": "For people who are blind or have low vision, the IRR calls for tactile paths and warning blocks, Braille and raised-letter signs, strong luminance contrast (at least 30%, and 50% for tactile blocks against the floor), straight walkways with defined edges, embossed evacuation plans, voice-guided elevators and escalators, and audible pedestrian signals. ATMs, kiosks and ticket machines must be speech-enabled with Braille or tactile instructions. Service-animal provisions include designated resting spaces, water bowls and relief areas, and service animals may accompany their handlers in public areas without extra fees."
+    },
+    {
+      "id": "hearing-disability",
+      "title": "Support for people who are deaf or hard of hearing",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A (A.9, C.17, D.6) (NCDA)",
+      "keywords": "deaf hearing hard of hearing assistive listening loop strobe visual alarm vibrating alarm sign language communication",
+      "text": "Hearing enhancement (assistive listening) systems are required in meeting rooms, halls and auditoriums, and at no fewer than one public information or service counter in places such as cinemas, hospitals, clinics, museums and transport terminals; the hearing-loss symbol must be displayed where they exist. Audio and visual fire alarms are required on all floors, accessible hotel rooms need strobe alarms and vibrating pillow or bed alarms, and elevators need a two-way visual emergency communication system. Counters should also offer clear signage and effective communication for people who are deaf or hard of hearing."
+    },
+    {
+      "id": "sensory-cognitive",
+      "title": "Sensory rooms and cognitive accessibility",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, A.11 and A.18 (NCDA)",
+      "keywords": "autism sensory room quiet calm cognitive noise overstimulation lighting pattern",
+      "text": "The revised IRR recommends muted surfaces and simple, uniform patterns along accessible routes to reduce visual distraction for people with cognitive disabilities or on the autism spectrum. Sensory rooms give a place to rest from excessive stimulation: quiet and private, on the same level as the main public areas, with a recommended minimum size of 2,500 x 2,500 mm, a doorway at least 900 mm wide with no threshold or step, good lighting and ventilation, comfortable seating and a call button. Signage should be kept simple and easy to understand."
+    },
+    {
+      "id": "counters",
+      "title": "Service counters and information desks",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, C.14 Ticket Office Counters and Information Desks (NCDA)",
+      "keywords": "counter desk ticket cashier service window two-level height knee",
+      "text": "Customer-service counters, ticket offices and information desks use two levels: a lower level 750 mm high and a higher level of about 950 to 1,100 mm. Counters need at least 700 mm of vertical legroom, a depth of 480 mm and a width of at least 900 mm, with a 1,500 x 1,500 mm clear floor area for approach. Signage uses raised letters and Braille, and hearing enhancement systems are provided at counters."
+    },
+    {
+      "id": "dining",
+      "title": "Restaurants and eateries",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, C.16 Restaurants (NCDA)",
+      "keywords": "restaurant eatery cafe food court dining table seating menu",
+      "text": "Eating places need a 1,500 mm circulation path in front of stalls and an accessible route at least 900 mm wide to the tables for persons with disabilities. Where seating is fixed, 10% of dining tables (any fraction counts as one) must be accessible. Accessible tables are 750 mm high with knee space 700 mm high and 480 mm deep, are marked with the symbol of access, and have 900 x 1,200 mm of clear space; service counters use the two-level design."
+    },
+    {
+      "id": "lodging",
+      "title": "Hotels and other lodging",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, C.17 Hotels, Apartelles, Dormitories (NCDA)",
+      "keywords": "hotel room apartelle dormitory lodging guest room bed peephole switch outlet",
+      "text": "Two percent of the guest rooms in hotels, apartelles, dormitories and similar lodging must be accessible. These rooms have lever-type handles, a lower peephole at 1,000 mm, switches at about 1,200 mm, electrical outlets not lower than 450 mm, a bed no higher than 500 mm, easy-to-open or sliding closet doors, strobe and vibrating alarms for guests with hearing disabilities, an emergency assistance button, and an accessible bathroom."
+    },
+    {
+      "id": "waiting-rest",
+      "title": "Waiting areas, seating and rest areas (older adults)",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, C.18 Designated Rest Areas (NCDA)",
+      "keywords": "seniors elderly older adults seating bench rest waiting priority drinking fountain breastfeeding fatigue",
+      "text": "Waiting areas need a clear floor space of at least 1,800 x 1,800 mm in front of seating, a mix of seats with and without backs and armrests, and at least 5% of seats designated as priority seating. Benches for resting should be placed at no more than 30 m intervals, with shade outdoors. Drinking fountains are 750 to 900 mm high with clear floor space for a wheelchair, and a nursing and diaper-changing room should be provided. These features also help older adults and people who tire easily."
+    },
+    {
+      "id": "stairs",
+      "title": "Stairs and handrails",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, A.5 and A.10 (NCDA)",
+      "keywords": "stairs staircase step riser tread handrail nosing landing",
+      "text": "Where stairs are on an accessible route, a ramp, lift or elevator must also be provided. Risers are at most 150 mm and treads at least 300 mm. Handrails run continuously on both sides at 900 mm and 700 mm and extend 300 mm beyond the first and last step. Nosings are slip-resistant with 30% contrast, open stringers and spiral stairs are not allowed, accessible stairs are 1.50 m wide, landings come at most every 3 m, and warning tactile blocks 600 mm deep are placed 300 mm before the stairs."
+    },
+    {
+      "id": "emergency",
+      "title": "Emergency evacuation and safety",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, Sections D (Safety) (NCDA)",
+      "keywords": "emergency evacuation fire alarm refuge exit excavation fence safety roadworks",
+      "text": "Areas of refuge, at least 900 x 1,200 mm per wheelchair user, must be smoke-proof, identified by illuminated signs, and have an emergency communication system placed 700 to 900 mm above the floor. Embossed evacuation plans readable by touch and sight belong in the lobby of each floor, and audio and visual alarms are required on all floors. Excavations on roads and sidewalks must be fenced with a rail at least 1,000 mm high and a tapping rail no higher than 350 mm, and footways beside obstructions must stay at least 1,200 mm wide."
+    },
+    {
+      "id": "transport",
+      "title": "Transport facilities",
+      "type": "real-paraphrased",
+      "source": "2024 Revised IRR of BP 344, Appendix A, E.5 Transportation Facilities (NCDA)",
+      "keywords": "transport station terminal train bus platform gate boarding airport fare gate respite",
+      "text": "Accessible pathways in transport facilities are at least 1,800 mm wide, so two wheelchair users can pass. Controlled passages such as fare gates need at least one path 900 mm wide, using swing or retractable gates rather than tripod types. Platform screen doors have a clear width of 900 mm. Respite areas with priority seating are provided every 30 m or less, boarding platforms should be level with the vehicle or have a portable ramp or gap filler, and at least two elevators should serve each floor."
+    },
+    {
+      "id": "law-overview",
+      "title": "Philippine accessibility law (BP 344)",
+      "type": "real-paraphrased",
+      "source": "Batas Pambansa Blg. 344 (1983) and its IRR; 2024 Revised IRR (NCDA); RA 7277 (Magna Carta for Disabled Persons)",
+      "keywords": "law legal bp 344 batas pambansa accessibility law irr ncda ra 7277 magna carta requirement permit rights",
+      "text": "Batas Pambansa Blg. 344 (1983), the Accessibility Law, requires certain buildings, institutions, establishments and public utilities to install facilities and devices that enhance the mobility of persons with disabilities, and ties building permits to compliance. Its Implementing Rules and Regulations (IRR) set the minimum technical requirements in Appendix A, and a revised IRR was published in 2024. The National Council on Disability Affairs (NCDA) is the national agency for disability affairs, and Republic Act 7277, the Magna Carta for Disabled Persons, is the broader rights law. AccessAble gives general information and is not legal advice."
+    },
+    {
+      "id": "report-barrier",
+      "title": "What to do when you find a barrier",
+      "type": "synthetic",
+      "source": "Written by the AccessAble team (general guidance, not an official procedure)",
+      "keywords": "report barrier complaint broken blocked repair who to contact building official pdao ncda document photo",
+      "text": "Document the problem with the date, place and a photo if it is safe to take one. Tell the venue manager first, because many problems can be fixed quickly. If nothing changes, contact the local building official or your city or municipality's Persons with Disability Affairs Office if it has one, or the NCDA at the national level. You can also use the Community Report form on this page; reports stay pending until an administrator reviews them, and AccessAble does not forward them to any government office."
+    },
+    {
+      "id": "visit-preparation",
+      "title": "Preparing for a visit",
+      "type": "synthetic",
+      "source": "Written by the AccessAble team (general guidance, not an official procedure)",
+      "keywords": "visit plan prepare call ahead questions ask venue checklist trip before going",
+      "text": "Call or message the venue before you go and ask specific questions rather than 'is it accessible?': Is there a step-free route from the drop-off point to the room I need? What is the clear width of the doors? Is the elevator working today? Where is the accessible restroom? Is accessible parking available? Can staff assist? Ask for recent photos if possible and note the date you checked, because conditions change. The checklist tool on this page can build a tailored list of questions."
+    },
+    {
+      "id": "measuring-guide",
+      "title": "How to measure a ramp or a door",
+      "type": "synthetic",
+      "source": "Written by the AccessAble team (measuring tips; the limits quoted come from the 2024 Revised IRR)",
+      "keywords": "measure measuring tape rise run slope ramp door clear width calculate how to",
+      "text": "To check a ramp, measure the vertical rise (the height from the lower to the upper level) and the horizontal length of the ramp. Slope equals rise divided by length: for example, 30 cm of rise over 6 m of length is 0.05, which is 5% or 1:20. Also measure the clear width between handrails or edges. To check a door, open it to 90 degrees and measure the narrowest clear gap between the face of the door and the stop or jamb. Give the numbers to the ramp or door checker tool, along with the unit."
+    },
+    {
+      "id": "about-accessable",
+      "title": "About AccessAble and what it can and cannot do",
+      "type": "synthetic",
+      "source": "Written by the AccessAble team",
+      "keywords": "about accessable chatbot what can you do help limits capabilities cannot certify purpose sdg 11",
+      "text": "AccessAble is a student-built assistant supporting SDG 11 (Sustainable Cities and Communities), especially the goal of accessible public spaces and transport for persons with disabilities and older persons. It can answer questions from its accessibility knowledge base, check a ramp slope or a door width you measured, search the sample directory, build a visit checklist, and remember what you tell it during this conversation. It cannot certify that a place is accessible, give medical or legal advice, show live conditions or directions, or verify the directory, which contains fictional demonstration records."
+    }
+  ]
+}
