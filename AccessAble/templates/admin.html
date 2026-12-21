@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>AccessAble Reports</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<header>
+  <a class="logo" href="/">AccessAble</a>
+  <form method="post" action="/admin/logout">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <button class="btn light">Log out</button>
+  </form>
+</header>
+<main class="section">
+  <p class="eyebrow">ADMINISTRATION</p>
+  <h1>Community reports</h1>
+  {% with messages = get_flashed_messages() %}{% for m in messages %}<p class="error" role="alert">{{ m }}</p>{% endfor %}{% endwith %}
+  {% if reports %}
+  <div class="tablewrap">
+    <table>
+      <caption class="sr-only">Community reports, newest first</caption>
+      <thead>
+        <tr><th scope="col">Place</th><th scope="col">Type</th><th scope="col">Description</th><th scope="col">Date (UTC)</th><th scope="col">Status</th><th scope="col">Action</th></tr>
+      </thead>
+      <tbody>
+      {% for r in reports %}
+        <tr>
+          <td>{{ r["place_name"] }}<br><small>{{ r["category"] }}</small></td>
+          <td>{{ r["report_type"] }}</td>
+          <td>{{ r["description"] }}{% if r["contact"] %}<br><small>{{ r["contact"] }}</small>{% endif %}</td>
+          <td>{{ r["created_at"] }}</td>
+          <td>{{ r["status"] }}</td>
+          <td>
+            <form method="post" action="/admin/report/{{ r['id'] }}/Reviewed">
+              <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+              <button class="mini" aria-label="Mark report {{ r['id'] }} for {{ r['place_name'] }} as reviewed">Reviewed</button>
+            </form>
+            <form method="post" action="/admin/report/{{ r['id'] }}/Rejected">
+              <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+              <button class="mini danger" aria-label="Reject report {{ r['id'] }} for {{ r['place_name'] }}">Reject</button>
+            </form>
+          </td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <p>No reports submitted yet.</p>
+  {% endif %}
+</main>
+</body>
+</html>
